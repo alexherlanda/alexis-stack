@@ -1,4 +1,4 @@
-# alexis-stack
+# astack
 
 Cada skill vive en `skills/<nombre>/SKILL.md`. El repo es un plugin de Claude Code: corre `claude plugin validate .` después de tocar un manifiesto o un frontmatter.
 
