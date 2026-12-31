@@ -2,5 +2,6 @@
   "name": "astack",
   "description": "Alexis's personal stack of skills.",
   "author": { "name": "Alexis Herlanda" },
-  "repository": "https://github.com/alexherlanda/astack"
+  "repository": "https://github.com/alexherlanda/astack",
+  "experimental": { "evals": "tests" }
 }

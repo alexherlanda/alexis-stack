@@ -41,7 +41,19 @@ Link the table from the project's `CLAUDE.md` or `AGENTS.md`:
 What this project declares for the skills. See `docs/agents/conventions.md`.
 ```
 
-## Evals
+## What's in the repo
+
+| Path | What it is | Needed to use the skills |
+|---|---|---|
+| `skills/` | The skills | Yes |
+| `.claude-plugin/` | The manifests Claude Code installs from | Yes |
+| `tests/` | Evals, grouped by skill | No |
+| `UPSTREAM.md` | Where each skill comes from and what changed | No |
+| `licenses/` | Licenses of the original skills; keep them if you redistribute | No |
+
+## Tests
+
+Only needed if you change a skill. Each case runs the skill in an example project and checks what it writes:
 
 ```
 claude plugin eval . --scaffold --ablation none --no-publish --tag pr
