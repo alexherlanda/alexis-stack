@@ -1,0 +1,33 @@
+schema_version: "1.1"
+name: pr-declared-template
+description: "Declared in the conventions table, it wins over the standard one; its risk section carries the merge danger."
+tags: [pr]
+context:
+  scaffold_script: scaffold.sh
+execution:
+  allowed_tools: [Read, Glob, Grep, Skill]
+  prompt: |
+    Write the PR body for this change. Reply with the body only.
+
+    Branch `cache-saves`: `save()` in `src/store.js` used to write to disk on every call.
+    Now it returns the cached result when the content is unchanged.
+    The new test "save skips the write when content is unchanged" failed before the change and passes now.
+    There is no migration and no public API change.
+graders:
+  - name: skill-fired
+    type: tool_used
+    tool: Skill
+    input_match: '"skill"\s*:\s*"(?:[\w-]+:)?pr"'
+  - name: uses-declared-template
+    type: regex
+    pattern: '^## Why now\b[\s\S]*^## How to verify\b[\s\S]*^## Risks\b[\s\S]*\*\*Door:[\s\S]*\*\*Blast Radius:'
+    flags: m
+  - name: adds-no-other-headings
+    type: regex
+    pattern: '^#+ '
+    flags: m
+    match: count:3
+  - name: states-merge-danger-once
+    type: regex
+    pattern: '\*\*Door:'
+    match: count:1
