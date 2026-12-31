@@ -1,0 +1,12 @@
+{
+  "name": "alexis-stack",
+  "description": "Stack personal de skills de Alexis.",
+  "owner": { "name": "Alexis Herlanda" },
+  "plugins": [
+    {
+      "name": "alexis",
+      "source": "./",
+      "description": "Stack personal de skills de Alexis."
+    }
+  ]
+}
