@@ -1,12 +1,12 @@
 {
   "name": "astack",
-  "description": "Stack personal de skills de Alexis.",
+  "description": "Alexis's personal stack of skills.",
   "owner": { "name": "Alexis Herlanda" },
   "plugins": [
     {
       "name": "astack",
       "source": "./",
-      "description": "Stack personal de skills de Alexis."
+      "description": "Alexis's personal stack of skills."
     }
   ]
 }

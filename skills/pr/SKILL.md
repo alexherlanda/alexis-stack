@@ -9,7 +9,27 @@ metadata:
     url: "https://github.com/humanlayer/skills/blob/main/plugins/show-me/skills/show-me/SKILL.md"
 ---
 
-Use this template for writing the PR body:
+Skip all preambles and keep prose brief. Use the user's domain language from `GLOSSARY.md`.
+
+## Template
+
+Write the PR body with the first template that exists:
+
+1. **Declared**: the `PR template` row of the project's conventions table, `docs/agents/conventions.md`.
+2. **Standard**: the repo's own, with filenames in any case.
+   - GitHub: `pull_request_template.md` in the root, `docs/`, or `.github/`; without one, the file that fits the change in a `PULL_REQUEST_TEMPLATE/` folder in any of those.
+   - GitLab: `Default.md` in `.gitlab/merge_request_templates/`; without one, the file there that fits the change.
+3. **Built-in**: the one below.
+
+Keep a project template's headings and order. Fill each section that matches one under **Sections** with that guidance, whatever its heading:
+
+- **Summary**: what changed ("Description", "Changes").
+- **Evidence**: proof that it works ("Testing", "How to verify").
+- **Merge Danger**: the risk of merging ("Risks", "Impact", "Rollback").
+
+Fill the rest as the template asks. Every PR body states the **Door** and **Blast Radius** once: in the template's matching section or, when it has none, in a `## Merge Danger` section added at the end. That is the only section to add.
+
+## Built-in template
 
 ```markdown
 ## Summary
@@ -33,8 +53,6 @@ Use this template for writing the PR body:
 ```
 
 ## Sections
-
-Skip all preambles and keep prose brief. Use the user's domain language from `GLOSSARY.md`.
 
 ### Summary
 
